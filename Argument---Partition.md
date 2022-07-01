@@ -6,8 +6,8 @@ Depending on the major mode you are using ampart for (normal mode, clone mode, u
 **Syntax** name:offset:size:mask  
 **Availability** normal mode, clone mode, update mode  
 **Parts**:
-- **name**: Partition name, [a-z], [A-Z], and _(underscore), 15 characters at max. Must be set.    
-  - **Requirement**: must be set  
+- **name**: Partition name, [a-z], [A-Z], and _(underscore), 15 characters at max. Reserved names (``bootloader``, ``reserved``, ``env``) can **only** be set in **clone mode**    
+  - **Requirement**: Must be set  
   *eg:boot, system, data, vbmeta_boot_a*
 - **offset**: Parititon offset, absolute offset (relative to the disk's start), or relative offset (relative to last partition's end). Must be set in clone mode. When leaved empty in normal/update modes, default to last partition's end.
   - **absolute offset**:
