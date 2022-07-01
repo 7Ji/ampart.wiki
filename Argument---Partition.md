@@ -23,9 +23,8 @@ Depending on the major mode you are using ampart for (normal mode, clone mode, u
       - **Availability**: normal mode, update mode   
       *e.g.: +8M, +0, +4K*
   - **Requirement**:
-    - **Normal mode**: optional, default to last partition's end if empty
+    - **Normal/Update mode**: optional, default to last partition's end if empty
     - **Clone mode**: must be set
-    - **Update mode**: optional, default to last partition's end if empty
 - **size**: Partition size.
   - **Syntax**: {Integer}({Suffix})
     - **Integer** [0-9]+
