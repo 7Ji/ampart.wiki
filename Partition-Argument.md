@@ -1,3 +1,5 @@
+**WARNING: THIS WIKI IS ONLY INTENDED TO BE USED WITH AMPART PRIOR TO COMMIT 2706de76d36d0663eb2d352cc197a3d236c7a490 (v0.1.1), FOR DOCUMENTATION OF THE CURRENT VERSION, READ THE DOC IN THE REPO DIRECTLY**
+
 This documents the partition arguments used in ampart
 
 Depending on the major mode you are using ampart for (normal mode, clone mode, update mode), the partition can be described in different ways
