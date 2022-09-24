@@ -1,3 +1,5 @@
+**WARNING: THIS WIKI IS ONLY INTENDED TO BE USED WITH AMPART PRIOR TO COMMIT 2706de76d36d0663eb2d352cc197a3d236c7a490 (v0.1.1), FOR DOCUMENTATION OF THE CURRENT VERSION, READ THE DOC IN THE REPO DIRECTLY**
+
 ## EmuELEC
 EmuELEC is the only platform that I official support, ampart is included in EmuELEC officially and releases since 4.6-test includes it directly. You can use ampart direct from post-4.6-test images, and use the bundled installation script aminstall.
 
