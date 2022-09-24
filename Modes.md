@@ -1,3 +1,5 @@
+**WARNING: THIS WIKI IS ONLY INTENDED TO BE USED WITH AMPART PRIOR TO COMMIT 2706de76d36d0663eb2d352cc197a3d236c7a490 (v0.1.1), FOR DOCUMENTATION OF THE CURRENT VERSION, READ THE DOC IN THE REPO DIRECTLY**
+
 This documents the major and minor modes available in ampart, most of ampart's behaviour are different and you should choose wisely which mode you want to use
 # Major Modes
 You can only enable **one** major mode at each ampart session, these are the modes and their differences:
